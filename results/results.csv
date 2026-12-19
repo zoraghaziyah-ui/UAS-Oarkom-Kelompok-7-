@@ -1,0 +1,13 @@
+workload,design,accesses,hit_rate,amat,prefetch_issued,prefetch_accuracy,mem_traffic
+sequential,baseline_DM,4096,0.75,6.0,0,,1024
+sequential,alt_2way_LRU,4096,0.75,6.0,0,,1024
+sequential,pembanding_prefetch_buta,4096,0.999755859375,1.0048828125,1024,0.9990234375,1025
+sequential,usulan_2way+pref,4096,0.999267578125,1.0146484375,1022,0.9990215264187867,1025
+random,baseline_DM,4096,0.012939453125,20.7412109375,0,,4043
+random,alt_2way_LRU,4096,0.01318359375,20.736328125,0,,4042
+random,pembanding_prefetch_buta,4096,0.014892578125,20.7021484375,4021,0.00845560805769709,8056
+random,usulan_2way+pref,4096,0.01318359375,20.736328125,0,,4042
+conflict,baseline_DM,3200,0.0,21.0,0,,3200
+conflict,alt_2way_LRU,3200,0.99875,1.0249999999999995,0,,4
+conflict,pembanding_prefetch_buta,3200,0.999375,1.0124999999999997,4,0.5,6
+conflict,usulan_2way+pref,3200,0.99875,1.0249999999999995,0,,4
