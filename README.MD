@@ -68,19 +68,24 @@ Semua gambar dibuat oleh `make_figures.py` dan disimpan di `figures/`. Grafik di
 | `hasil_revisi.png` | Perbandingan v1 (reset) dan v2 (tolerant) pada workload campuran |
 
 digram_blok
-https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/diagram_blok.png?raw=true
+
+![image alt](https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/diagram_blok.png?raw=true)
 
 flowchart_akses
-https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/flowchart_akses.png?raw=true
+
+![image alt](https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/flowchart_akses.png?raw=true)
 
 flowchart_prefetcher
-https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/flowchart_prefetcher.png?raw=true
+
+![image alt](https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/flowchart_prefetcher.png?raw=true)
 
 hasil_eksperimen
-https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/hasil_eksperimen.png?raw=true
+
+![image alt](https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/hasil_eksperimen.png?raw=true)
 
 hasil_revisi
-https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/hasil_revisi.png?raw=true
+
+![image alt](https://github.com/zoraghaziyah-ui/UAS-Oarkom-Kelompok-7-/blob/main/Oarkom%20Diagram/hasil_revisi.png?raw=true)
 
 ## Workload
 
