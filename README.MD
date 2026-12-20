@@ -2,7 +2,7 @@
 
 Project Akhir Organisasi dan Arsitektur Komputer, Informatika, Fakultas Teknik, Universitas Bengkulu.
 
-Kelompok 7 (Cache Memory). Anggota: Zora Ghaziyah Wanie (G1A025027), Atiqah Najla Fadhilah Rachman (G1A025055), Ahmad Ali (G1A025059).
+Kelompok 7 (Cache Memory). Anggota: Zora Ghaziyah Wanie (G1A025027), Atiqah Najla Fadhilah Rachman (G1A025055), Ahmad Ali (G1A025057).
 
 ## Ringkasan
 
